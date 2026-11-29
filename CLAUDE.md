@@ -19,6 +19,12 @@ npm run verify   # contractes en Node pla: cronologia, maneta, enllaços, paleta
 
 El que es desplega és `dist/`: lloc estàtic pur, sense adaptador ni funcions des del 13/11/2026. Si trobes un `.vercel/output/` al disc, és d'abans i no compta.
 
+Si una peça «ha deixat de sortir» o «encara surt» contra el codi: matar el servidor de desenvolupament, arrencar-ne un de nou i recarregar en dur abans de llegir codi, sobretot després de tocar `astro.config.mjs` o `package.json`. Verificar després amb `npm run build` i el `dist/`.
+
+## Verificació sense panell
+
+Edge `--headless=new --remote-debugging-port=9333 --user-data-dir=<temp>`, pilotat per CDP des de Node (WebSocket natiu), servint `dist/`. `Page.captureScreenshot` en coordenades de document. Per veure un SVG: rasteritzar-lo amb `sharp` (resoldre abans `var(--token)` i `currentColor`). Amb el document ocult, substituir `requestAnimationFrame` per `setTimeout(…,16)` abans del primer `kick`. Aturar només el procés amb el perfil temporal, mai `taskkill /IM msedge.exe`.
+
 ## Paritat CA–FR: tres capes, tres fitxers
 
 L'invariant central del projecte és que cap llengua va per davant de l'altra. No l'imposa un sol mecanisme, i cal saber quin et parla quan alguna cosa falla:
@@ -34,6 +40,8 @@ Afegir una tercera llengua al registre de `utils.ts` fa caure [src/data/cases.ts
 El codi de La Ruta és al dipòsit `MRwebperso/la-ruta`; el lloc el serveix a `/ruta/` pel rewrite de `vercel.json`, amb la seva CSP estreta (vegeu README). Els prototips `/hero-demo/`, `/la-ruta/` i `/la-travessa/` s'han esborrat (novembre 2026): no els recreïs.
 
 ## Convencions
+
+**Astro 7 no és un pas mecànic.** Provat el 29/10/2026 en una còpia, mai al dipòsit: la portada d'escriptori es trenca per l'ordre del CSS (un fitxer per component). Arreglar abans l'ordre del CSS i comparar captures píxel a píxel. Estat al README («Dependències i avisos d'`npm audit`»).
 
 **Comentaris i missatges de commit en català.** Els comentaris del codi expliquen el perquè d'una decisió, sovint amb la contrapartida assumida i la data en què l'usuari la va prendre; no els redueixis a descripcions del què.
 

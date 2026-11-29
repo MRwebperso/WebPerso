@@ -55,7 +55,7 @@ Estat: **Al lloc** (ja publicat), **Lletres** (afirmat per Miquel a les lletres,
 Cada pas acaba amb la condició que el dona per fet.
 
 1. **Llegeix** aquest fitxer, `examples/`, `src/data/home.ts` i els sis JSON de `src/content/cases/`. *Fet quan* pots dir en una frase qui llegeix cada secció i què en decideix.
-2. **Pregunta** a Miquel, en un sol lot i abans d'escriure, tot el que el banc de fets marca **A fixar**. *Fet quan* cap fet de la teva redacció depèn d'una resposta que falta.
+2. **Pregunta** a Miquel, en un sol lot i abans d'escriure, tot el que el banc de fets marca **A fixar**, i demana-li en una línia l'angle de cada secció, no només els fets. *Fet quan* cap fet de la teva redacció depèn d'una resposta que falta.
 3. **Redacta** tota la portada de cop (hero, serveis, mètode, fitxes del carril): català i francès, cadascun des de zero. *Fet quan* les quatre seccions diuen el mateix amb una sola veu (visible / invisible / ús crític de la IA).
 4. **Proposa dues variants** del hero i de la secció d'IA, i deixa triar a Miquel.
 5. **Llegeix com el lector.** Un sol subagent de només lectura i sense context previ fa de secretari d'ajuntament petit i després d'empresa: què em venen?, quina frase no em crec? *Fet quan* cada marca té una correcció o una raó per deixar-la.
